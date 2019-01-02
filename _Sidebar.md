@@ -1,3 +1,3 @@
 Table of Contents
 -----------------
-1. 
+* [Home](https://github.com/janfic/ISP2019/wiki)
