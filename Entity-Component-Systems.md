@@ -7,3 +7,7 @@ An Entity-Component System (ECS) based game is data driven system. Entities hold
 * Engine ( Holds active Systems, Entities, and unused Components )
 
 The main feature of a ECS is the easy adding and removing of Components to Entities. This changes their behavior on the fly due to the way Systems, and Families work.
+
+The ECS this DSL will be using is Ashley, an extension for the game framework, libGDX. More details about these two can be found here: 
+[libgdx](https://libgdx.badlogicgames.com/)
+[ashley](https://github.com/libgdx/ashley/wiki)
