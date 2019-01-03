@@ -3,4 +3,10 @@
 * Information about Context
   * [Entity Component Systems](https://github.com/janfic/ISP2019/wiki/Entity-Component-Systems)
 * USER DSL
-  * [Definitions](https://github.com/janfic/ISP2019/wiki/Defintions)
+  * [Definitions](https://github.com/janfic/ISP2019/wiki/Definitions)
+    * Component Definitions
+    * Entity Definitions
+    * Script Definitions
+    * Asset Definitions
+    * System Definitions
+    * Pack Definitions
