@@ -2,7 +2,8 @@
 * [Home](https://github.com/janfic/ISP2019/wiki)
 * Information about Context
   * [Entity Component Systems](https://github.com/janfic/ISP2019/wiki/Entity-Component-Systems)
-* USER DSL
+* USER Specification
+  * Syntax and Basic Structure
   * [Definitions](https://github.com/janfic/ISP2019/wiki/Definitions)
     * Component Definitions
     * Entity Definitions
@@ -10,3 +11,6 @@
     * Asset Definitions
     * System Definitions
     * Pack Definitions
+* USER Translator
+  * Structure
+  * Program Flow
