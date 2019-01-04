@@ -51,7 +51,7 @@ We can define the component much like we did in [Tricking the USER] similar to t
 
 To do this we need to add to the Binding: 
 ```groovy
-binding.component = { def type ->
-    translation.type = type
+binding.component = {
+    translation.type = "Component"
 }
 ```
