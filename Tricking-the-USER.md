@@ -42,3 +42,4 @@ say "Hello, World!"
 This is tricking the user into writing Groovy without them knowing it, or even what it is. But because of the strength of Groovy this is completely possible with USER, this developing DSL.
 
 This will be the idea behind the translator.
+The user will write a script that gives all the information to the translator so it can do its thing.
