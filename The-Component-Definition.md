@@ -47,4 +47,4 @@ Though lets focus on the basic structure. A keyword `component` then the name of
 
 The purpose of the `component` keyword is to tell the translator that we are translating a Component Definition. The next word is the name, that will match the file name, this will make more sense later. Next is a closure, marked by a set of a braces. 
 
-We can define the component much like we did in [Tricking the USER] similar to the 
+We can define the component much like we did in [Tricking the USER] similar to the `say` keyword we created. 
