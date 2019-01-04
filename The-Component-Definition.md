@@ -55,3 +55,14 @@ binding.component = {
     translation.type = "Component"
 }
 ```
+
+With this in mind, we can do something similar with the name. However this is tricky because when the user writes the name of the component in the script, the Shell does not know what it means. And because it is not a keyword, it can be anything this may look tricky, but there is an even trickier solution. If we make it a rule that the name of the file should be the name of the definition we have that information on hand when we create the binding. This means we can create a closure with the file name and the user must use that name to have the script run successfully. It will look something like this:
+```groovy
+//assume this block has been passed a File object named 'file'
+translation.name = file.name.substring(0, file.name.lastIndexOf('.'))
+binding."$translation.name" = { Closure c ->
+    c()
+    c
+}
+```
+Groovy allows the syntax of creating a map entry with a . followed my the name or string containing the name. In a String in a Groovy the '$' is an escape character to allow variables to be replaced by their values. This is how we can give meaning to the name in the script the user creates.
