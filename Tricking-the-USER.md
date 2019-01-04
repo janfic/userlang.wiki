@@ -1,4 +1,4 @@
-Because Groovy is such a well made language for creating DSLs, as well as a visually appealing language as well, it is in USER's best interest that we use it. BUT what if I said that the user of USER will also be using it?
+Groovy is such a well made language for creating DSLs, as well as a visually appealing language as well, it is in USER's best interest that we use it. BUT what if I said that the user of USER will also be using it?
 
 Groovy can disguise itself as a different language. For example, Gradle looks like a language on its own but in reality is is truly just Groovy that has given meaning to itself. Here is a better example:
 
@@ -40,3 +40,5 @@ say "Hello, World!"
 ```
 
 This is tricking the user into writing Groovy without them knowing it, or even what it is. But because of the strength of Groovy this is completely possible with USER, this developing DSL.
+
+This will be the idea behind the translator.
