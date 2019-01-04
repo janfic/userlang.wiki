@@ -29,6 +29,11 @@ shell = new GroovyShell(binding)
 ```
 And now that we have the shell we can now "compile" user scripts for the conversation DSL. I use compile very lightly here because to the user it might seem like we are compiling, but in reality we are running their Groovy script in our Binding, the context that we set up for this mini-DSL that is conversations.
 
+Given the file that the user wants to run,`userFile`, we can just do:
+```groovy
+shell.evaluate(userFile)
+```
+
 So now the user can type something pretty abstract for the computer and have it do what they mean: 
 ```groovy
 say "Hello, World!"
