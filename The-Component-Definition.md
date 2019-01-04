@@ -66,3 +66,5 @@ binding."$translation.name" = { Closure c ->
 }
 ```
 Groovy allows the syntax of creating a map entry with a . followed my the name or string containing the name. In a String in a Groovy the '$' is an escape character to allow variables to be replaced by their values. This is how we can give meaning to the name in the script the user creates.
+
+The `c()` is there to run the closure passed to this closure. This will allow the block after the name, the one that gives more information to the translator to be run. The `c` after that is just a return statement that returns the closure to prevent it from returning the result of the closure.
