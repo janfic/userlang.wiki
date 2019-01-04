@@ -12,5 +12,6 @@
     * System Definitions
     * Pack Definitions
 * USER Translator
+  * [Tricking the USER](https://github.com/janfic/ISP2019/wiki/Tricking-the-USER)
   * Structure
   * Program Flow
