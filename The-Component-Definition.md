@@ -50,7 +50,7 @@ The purpose of the `component` keyword is to tell the translator that we are tra
 We can define the component much like we did in [Tricking the USER] similar to the `say` keyword we created.
 
 To do this we need to add to the Binding: 
-```
+```groovy
 binding.component = { def type ->
     translation.type = type
 }
