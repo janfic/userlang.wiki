@@ -24,9 +24,9 @@ import com.badlogic.ashley.core.Component
 class PositionComponent implements Component {
     float x, y, z
     PositionComponent() {
-        x = 0;
-        y = 0;
-        z = 0;
+        x = 0
+        y = 0
+        z = 0
     }
 }
 ```
