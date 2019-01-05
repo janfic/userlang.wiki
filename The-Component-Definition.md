@@ -72,7 +72,9 @@ The `body()` is there to run the closure passed to this closure. This will allow
 ### Fields
 Each Component must contain fields so it can contain the data necessary in the game. A field is required two things, a name and a type, and we need a list of them. The best data structure for this is a Map. The Map in Groovy is very useful and easy to read to the average user. Our syntax for our USER fields declaration will look like this:
 ```groovy
-fields name:type, name:type, name:type
+component PositionComponent {
+    fields name:type, name:type, name:type
+}
 ```
 this may feel unintuitive to programmers that have coded in a typed language. But to the average user this, I perceive won't be a large issue. In fact, later it may be possible so the order doesn't matter, with the use of some checking before translation. In addition, because we are using Groovy Maps the syntax is pretty free. These are also valid ways to write it:
 ```groovy
