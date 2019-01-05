@@ -62,9 +62,35 @@ With this in mind, we can do something similar with the name. However this is tr
 translation.name = file.name.substring(0, file.name.lastIndexOf('.'))
 binding."$translation.name" = { Closure c ->
     c()
-    c
+    return c
 }
 ```
 Groovy allows the syntax of creating a map entry with a . followed my the name or string containing the name. In a String in a Groovy the '$' is an escape character to allow variables to be replaced by their values. This is how we can give meaning to the name in the script the user creates.
 
-The `c()` is there to run the closure passed to this closure. This will allow the block after the name, the one that gives more information to the translator to be run. The `c` after that is just a return statement that returns the closure to prevent it from returning the result of the closure.
+The `c()` is there to run the closure passed to this closure. This will allow the block after the name, the one that gives more information to the translator to be run. The `return c` after that is just a return statement that returns the closure to prevent it from returning the result of the closure.
+
+### Fields
+Each Component must contain fields so it can contain the data necessary in the game. A field is required two things, a name and a type, and we need a list of them. The best data structure for this is a Map. The Map in Groovy is very useful and easy to read to the average user. Our syntax for our USER fields declaration will look like this:
+```groovy
+fields name:type, name:type, name:type
+```
+this may feel unintuitive to programmers that have coded in a typed language. But to the average user this, I perceive won't be a large issue. In fact, later it may be possible so the order doesn't matter, with the use of some checking before translation. In addition, because we are using Groovy Maps the syntax is pretty free. These are also valid ways to write it:
+```groovy
+fields x:int,
+       y:int,
+       z:int
+```
+or
+```groovy
+fields (x:int, y:int, z:int)
+```
+There is a lot of freedom in this regard.
+
+But anyway the way to do this in the translator is just to add to the binding as usual!
+
+```groovy
+binding.fields = { Map map ->
+    translation.fields = map
+}
+```
+Simple!
