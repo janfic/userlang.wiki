@@ -94,3 +94,17 @@ binding.fields = { Map map ->
 }
 ```
 Simple!
+### Packs
+We also need a way to tell the translator which Pack the Component is in. This is simple as well. The USER code can look like this
+```groovy
+component TestComponent {
+    pack "core"
+    fields x:float, y:float
+}
+```
+To do this is the same. USE THE BINDING
+```groovy
+binding.pack = { String p ->
+    translation.pack = p
+}
+```
