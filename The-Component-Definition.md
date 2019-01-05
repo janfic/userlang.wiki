@@ -60,14 +60,14 @@ With this in mind, we can do something similar with the name. However this is tr
 ```groovy
 //assume this block has been passed a File object named 'file'
 translation.name = file.name.substring(0, file.name.lastIndexOf('.'))
-binding."$translation.name" = { Closure c ->
-    c()
-    return c
+binding."$translation.name" = { Closure body ->
+    body()
+    return body
 }
 ```
 Groovy allows the syntax of creating a map entry with a . followed my the name or string containing the name. In a String in a Groovy the '$' is an escape character to allow variables to be replaced by their values. This is how we can give meaning to the name in the script the user creates.
 
-The `c()` is there to run the closure passed to this closure. This will allow the block after the name, the one that gives more information to the translator to be run. The `return c` after that is just a return statement that returns the closure to prevent it from returning the result of the closure.
+The `body()` is there to run the closure passed to this closure. This will allow the block after the name, the one that gives more information to the translator to be run. The `return body` after that is just a return statement that returns the closure to prevent it from returning the result of the closure.
 
 ### Fields
 Each Component must contain fields so it can contain the data necessary in the game. A field is required two things, a name and a type, and we need a list of them. The best data structure for this is a Map. The Map in Groovy is very useful and easy to read to the average user. Our syntax for our USER fields declaration will look like this:
@@ -84,16 +84,25 @@ or
 ```groovy
 fields (x:float, y:float, z:float)
 ```
-There is a lot of freedom in this regard.
+There is a lot of freedom in this regard. Perhaps too much. If we place the `fields` closure inside the main binding, then users will be able to write this anywhere in the Component Definition, not just the body.
 
-But anyway the way to do this in the translator is just to add to the binding as usual!
-
+Instead of this:
 ```groovy
 binding.fields = { Map map ->
     translation.fields = map
 }
 ```
-Simple!
+We should instead add it to the body:
+```groovy
+binding."$translation.name" = { Closure body ->
+    body.fields = { Map map ->
+         translation.fields = map
+    }
+    body()
+    return body
+}
+```
+
 ### Packs
 We also need a way to tell the translator which Pack the Component is in. This is simple as well. The USER code can look like this
 ```groovy
@@ -102,7 +111,14 @@ component TestComponent {
     fields x:float, y:float
 }
 ```
-To do this is the same. USE THE BINDING
+To do this is the same. USE THE BINDING. However, unlike the fields and the defaults we want the pack to have more freedom of where it can be placed. For example, much like in Java the current package is the first line of any class. To allow this and cater to programmers knowing this, we should allow the `pack "___"` line to be placed anywhere:
+```groovy
+pack 'core'
+component TestComponent {
+    fields x:float, y:float
+}
+```
+So we assign it to the main binding:
 ```groovy
 binding.pack = { String p ->
     translation.pack = p
