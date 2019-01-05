@@ -82,7 +82,7 @@ fields x:float,
 ```
 or
 ```groovy
-fields (x:int, y:int, z:int)
+fields (x:float, y:float, z:float)
 ```
 There is a lot of freedom in this regard.
 
