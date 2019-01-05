@@ -76,9 +76,9 @@ fields name:type, name:type, name:type
 ```
 this may feel unintuitive to programmers that have coded in a typed language. But to the average user this, I perceive won't be a large issue. In fact, later it may be possible so the order doesn't matter, with the use of some checking before translation. In addition, because we are using Groovy Maps the syntax is pretty free. These are also valid ways to write it:
 ```groovy
-fields x:int,
-       y:int,
-       z:int
+fields x:float,
+       y:float,
+       z:float
 ```
 or
 ```groovy
