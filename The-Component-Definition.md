@@ -129,11 +129,15 @@ Defaults can be a little tricky if you think more about them and the data that C
 ```groovy
 defaults sprite:{new Sprite("path/to/sprite.png")}
 ```
-However, to expect an average user to know what this means and to do it correctly without aggravation or difficulty is a little far-fetched. This is where the use of Asset Definitions come in handy. With Assets the user can define one, or use a predefined one. An asset is just a closure similar to this one that returns a new object but it contains more information, to the translator, and game. So now this can be acceptable:
+However, to expect an average user to know what this means and to do it correctly without aggravation or difficulty is a little far-fetched. This is where the use of Asset and Script Definitions come in handy. With Assets and Scripts the user can define one, or use a predefined one. Assets and Scripts are just a closure similar to this one that returns a new object but it contains more information, to the translator, and game. So now this can be acceptable:
 ```groovy
-defaults sprite:(asset:sprite)
+defaults sprite:[asset:SpriteAsset]
 ```
-More info will need to be determined by the translator, and more information will be needed from the user (such as what pack the asset is from).
+or
+```groovy
+defaults x:0, y:0, z:[script:RandomInteger, min:0, max:100]
+```
+More info will need to be determined by the translator, and more information will be needed from the user (such as what pack the asset or script is from).
 
 To add this feature we must do some tricky things in the translator:
 
