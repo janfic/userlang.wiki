@@ -125,6 +125,17 @@ binding."$translation.name" = { Closure body ->
     return body
 }
 ```
+Defaults can be a little tricky if you think more about them and the data that Components can hold. What if the Component was named "SpriteComponent" and variables stored an animation? This can be done with the use of a closure:
+```groovy
+defaults sprite:{new Sprite("path/to/sprite.png")}
+```
+However, to expect an average user to know what this means and to do it correctly without aggravation or difficulty is a little far-fetched. This is where the use of Asset Definitions come in handy. With Assets the user can define one, or use a predefined one. An asset is just a closure similar to this one that returns a new object but it contains more information, to the translator, and game. So now this can be acceptable:
+```groovy
+defaults sprite:(asset:sprite)
+```
+More info will need to be determined by the translator, and more information will be needed from the user (such as what pack the asset is from).
+
+To add this feature we must do some tricky things in the translator:
 
 ### Packs
 We also need a way to tell the translator which Pack the Component is in. This is simple as well. The USER code can look like this
