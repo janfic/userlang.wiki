@@ -104,6 +104,27 @@ binding."$translation.name" = { Closure body ->
     return body
 }
 ```
+### Defaults
+Every Component when created is given value(data) to start with. These values can be given in a variety of ways. The first way is for the System that controls the creation of them, perhaps a spawning system, initializes them with predefined values. This may seem a good way of doing things, but Systems must be written by the user, and giving them an extra task, initializing Components, will lessen their understanding or burden them with mundane tasks in the game. A solution to this is to let the user create default values for the components. This can simply be expressed as a list, much like the fields list the user writes. This similar format makes it easier to learn as well:
+```groovy
+component PositionComponent {
+    fields x:int, y:int, z:int
+    defaults x:0, y:0, z:0
+}
+```
+In here the user would have the default values of this PositionComponent to be `(0, 0, 0)`. This can be added to the DSL similarly (exactly) how we added fields:
+```groovy
+binding."$translation.name" = { Closure body ->
+    body.fields = { Map map ->
+        translation.fields = map
+    }
+    body.defaults = { Map map ->
+        translation.defaults = map
+    }
+    body()
+    return body
+}
+```
 
 ### Packs
 We also need a way to tell the translator which Pack the Component is in. This is simple as well. The USER code can look like this
