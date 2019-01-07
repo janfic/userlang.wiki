@@ -32,13 +32,3 @@ The `script` keyword is similar to the `component` keyword; they both tell the t
 
 The `run` keyword denotes the start of the script in quotes.
 That is all to scripts!
-
-### Implementation
-The `script` keyword can be implemented much like we did `component`:
-```groovy
-binding.script = {
-    translation.type = "Script"
-}
-```
-Since every translation is using the same script we dont need to add `pack` or the file name! Instead we need to add `given` and `run`:
-```groovy
