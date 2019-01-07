@@ -15,3 +15,15 @@ class RandomInteger extends Closure {
     }
 }
 ```
+The Script is just a class that is also a closure. This means anything calling or using a script just needs to initialize then call it:
+```groovy
+    z = new RandomInteger([min:0, max:10])()
+```
+This is how a Script Definition looks:
+```groovy
+pack "core"
+script RandomInteger {
+    given min:int, max:int
+    run "Math.random() * (max - min) + min"
+}
+```
