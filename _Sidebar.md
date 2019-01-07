@@ -6,9 +6,9 @@
   * Syntax and Basic Structure
   * [Definitions](https://github.com/janfic/ISP2019/wiki/Definitions)
     * [Component Definitions](https://github.com/janfic/ISP2019/wiki/The-Component-Definition)
-    * Entity Definitions
-    * Script Definitions
+    * [Script Definitions](https://github.com/janfic/ISP2019/wiki/The-Script-Definition)
     * Asset Definitions
+    * Entity Definitions
     * System Definitions
     * Pack Definitions
 * USER Translator
