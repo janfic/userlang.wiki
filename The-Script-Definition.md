@@ -24,11 +24,12 @@ This is how a Script Definition looks:
 pack "core"
 script RandomInteger {
     given min:int, max:int
-    run "Math.random() * (max - min) + min"
+    run {
+        Math.random() * (max - min) + min
+    }
 }
 ```
 Lets break it down:
 The `script` keyword is similar to the `component` keyword; they both tell the translator what we are translating. The structure is the same as a Component Definition. The main two differences are that instead of `fields` we have `given`. This change is optional to the user. The user can still use `fields` when writing Script Definitions but it cannot use `given` when writing Component Definitions.
 
-The `run` keyword denotes the start of the script in quotes.
-That is all to scripts!
+The `run` keyword denotes where the contents of the script, ie. what will be run in the script, are.
