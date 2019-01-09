@@ -7,4 +7,5 @@
 * `given`
 * `run`
 * `defaults`
+* `uses`
 ***
