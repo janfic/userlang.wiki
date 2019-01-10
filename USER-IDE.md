@@ -1,0 +1,5 @@
+USER IDE is a game focusing on player developed content. The IDE in USER IDE doesn't stand for Integrated Developement Environment but instead In-Game Development Environment. Meaning the player is in the game to create it. This poses a few challenges development side but this can be done with tricks with Groovy, and libGdx's Ashley.
+
+To create this game the player must be able to create new Components, Entities, and Systems, during runtime. This can be done using Groovy's dynamic abilities. However, the game itself does not concern this project directly. The purpose of this project, the USER DSL, is to give the player an easier time playing the game by providing them a barrier to complex code. This will allow them to create the game with a limited knowledge of Groovy, libGdx, Ashley and Entity-Component System modding.
+
+To do this, the user must be able to easily read Definitions of Entities, Components, Assets, Systems, and Packs. Thus the USER DSL is formed
