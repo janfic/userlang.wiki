@@ -1,6 +1,5 @@
 ### Keywords
 * `component`
-* `script`
 * `asset`
 * `pack`
 * `fields`
