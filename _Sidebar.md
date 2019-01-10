@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Home](https://github.com/janfic/ISP2019/wiki)
-* Information about Context
+* Context
   * [Entity Component Systems](https://github.com/janfic/ISP2019/wiki/Entity-Component-Systems)
   * [USER IDE](https://github.com/janfic/ISP2019/wiki/USER-IDE)
 * [USER Specification](https://github.com/janfic/ISP2019/wiki/USER)
