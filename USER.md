@@ -6,5 +6,10 @@
 * `given`
 * `run`
 * `defaults`
-* `uses`
+* `family`
+* `families`
+* `eachFrame`
+* `endFrame`
+* `eachEntity`
+* 
 ***
