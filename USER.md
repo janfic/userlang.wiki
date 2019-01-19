@@ -13,3 +13,9 @@
 * `endFrame`
 * `eachEntity`
 ***
+### Component Structure
+```
+component ComponentName {
+
+}
+```
