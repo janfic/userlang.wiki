@@ -13,9 +13,9 @@
 * `endFrame`
 * `eachEntity`
 ***
-### Component Structure
+### Definition Structure
 ```
-component ComponentName {
+component/asset/entity/system DefinitionName {
 
 }
 ```
