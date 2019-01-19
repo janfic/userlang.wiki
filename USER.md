@@ -14,7 +14,7 @@
 * `eachEntity`
 ***
 ### Definition Structure
-```
+```groovy
 pack "packname"
 component|asset|entity|system DefinitionName {
 	fields|given fieldName:type
