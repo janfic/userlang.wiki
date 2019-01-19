@@ -15,7 +15,8 @@
 ***
 ### Definition Structure
 ```
-component/asset/entity/system DefinitionName {
-
+pack "packname"
+component|asset|entity|system DefinitionName {
+	...
 }
 ```
