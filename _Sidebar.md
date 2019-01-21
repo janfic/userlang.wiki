@@ -7,7 +7,7 @@
   * Syntax and Basic Structure
   * [Definitions](https://github.com/janfic/ISP2019/wiki/Definitions)
     * Component Definitions
-    * Asset Definitions
+    * [Asset Definitions](https://github.com/janfic/ISP2019/wiki/The-Asset-Definition)
     * Entity Definitions
     * System Definitions
     * Pack Definitions
