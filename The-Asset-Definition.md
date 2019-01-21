@@ -32,10 +32,27 @@ Now the call can look like this:
 ```
 
 The user can now use this as a value for a default:
+In components:
 ```groovy
 component PositionComponent {
 	fields x:int, y:int
 	defaults x:[ asset : "RandomIntegerAsset" ],
 		 y:[ asset : "RandomIntegerAsset" ]
+}
+```
+In entities:
+```groovy
+entity PlayerEntity {
+	components "PositionComponent",
+		   "VelocityComponent",
+		   "SpriteComponent"
+	defaults PositionComponent:[ 
+			x:[asset : "RandomIntegerAsset"], 
+			y:[asset : "RandomIntegerAsset"]
+		 ],
+		 VelocityComponent:[ 
+			x:[asset : "RandomVelocityAsset", min:0, max:1], 
+			y:[asset : "RandomVelocityAsset", min:0, max:1]
+		 ]
 }
 ```
