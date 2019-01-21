@@ -5,13 +5,28 @@ They can create an Asset Definition, perhaps named RandomIntegerAsset:
 ```groovy
 pack "Core"
 asset RandomIntegerAsset {
-	fields min:int, max:int
+	given min:int, max:int
 	run {
 		return (int)(Math.random() * (max-min)) + min
 	}
 }
 ```
 This can be then called with an Asset call:
+```groovy
+[ asset : "RandomIntegerAsset", min:0, max:10]
+```
+Defaults can also be set so the user doesn't need to do it every time. 
+```groovy
+pack "Core"
+asset RandomIntegerAsset {
+	given min:int, max:int
+	defaults min:0, max:10
+	run {
+		return (int)(Math.random() * (max-min)) + min
+	}
+}
+```
+Now the call can look like this:
 ```groovy
 [ asset : "RandomIntegerAsset" ]
 ```
