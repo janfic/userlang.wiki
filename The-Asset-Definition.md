@@ -30,3 +30,12 @@ Now the call can look like this:
 ```groovy
 [ asset : "RandomIntegerAsset" ]
 ```
+
+The user can now use this as a value for a default:
+```groovy
+component PositionComponent {
+	fields x:int, y:int
+	defaults x:[ asset : "RandomIntegerAsset" ],
+		 y:[ asset : "RandomIntegerAsset" ]
+}
+```
