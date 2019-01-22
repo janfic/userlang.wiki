@@ -123,4 +123,24 @@ system RenderSystem {
 ```
 
 ### Multi-Family Systems
-Systems sometimes require two families, or sometimes more (highly unlikely). A 
+Systems sometimes require two families, or sometimes more (highly unlikely). An example of this may be collisions. When two entities collide. What if when a PlayerEntity collides with a PelletEntity. How can this be represented with a system?
+
+First we need two families:
+```groovy
+system EatPelletSystem {
+	families pellets:[ position:"PositionComponent",
+		           nutrition:"NutritionComponent",
+			   hitbox:"HitBoxComponent",
+                           ...
+                         ],
+		 players:[ position:"PositionComponent",
+		          hitbox:"HitBoxComponent",
+                          velocity:"VelocityComponent",
+                          ...
+                        ]
+	eachEntity players:{
+		eachEntity pellets:{
+			...code comparing hitboxes...
+		}
+	}
+}
