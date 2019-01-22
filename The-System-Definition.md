@@ -50,7 +50,7 @@ system MovementSystem {
 	}
 }
 ```
-### Complexity
+## Complexity
 This may seem simple but what if we wanted to spawn in some entities instead of altering them? How would we even start?
 
 A scenario in which this may be useful is if there was coins for the Player to pick up, or pellets for a snake to slither on. Lets add pellets randomly to a 2d grid.
@@ -94,3 +94,33 @@ eachFrame {
 }
 ```
 Simple! This code just adds the time since last frame, `deltaTime`, does a check and if it is met then sets the timer to 0 and adds an pellet entity to the engine.
+
+### Frame Options
+Systems sometimes need to specify what to do at the end of the frame. For example if you had some tool and you need to tell the game to stop using the tool. For example, the RenderSystem has a family of Entities with a PositionComponent and a SpriteComponent. This requires a `SpriteBatch` tool to draw these sprites. The system will look like this:
+```groovy
+pack "Core"
+system RenderSystem {
+	fields batch:SpriteBatch
+	defaults batch:[make:SpriteBatch]
+
+	family position:"PositionComponent",
+	       sprite:"SpriteComponent"
+
+	//the batch requires a call to begin
+	eachFrame {
+		batch.begin()
+	}
+
+	eachEntity entities:{
+		batch.draw(sprite.sprite, position.x, position.y)
+	}
+
+	//the batch requires a call to end
+	endFrame {
+		batch.end()
+	}
+}
+```
+
+### Multi-Family Systems
+Systems sometimes require two families, or sometimes more (highly unlikely). A 
