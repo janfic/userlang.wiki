@@ -1,7 +1,7 @@
 ### Table of Contents
 * Background
-  * [Entity-Component Systems]
-  * [USER IDE]
+  * [Entity-Component Systems](https://github.com/janfic/ISP2019/wiki/Entity-Component-Systems)
+  * [USER IDE](https://github.com/janfic/ISP2019/wiki/USER-IDE)
 * [Definitions](https://github.com/janfic/ISP2019/wiki/Definitions)
   * [The Component Definition](https://github.com/janfic/ISP2019/wiki/The-Component-Definition)
   * [The Asset Definition](https://github.com/janfic/ISP2019/wiki/The-Asset-Definition)
