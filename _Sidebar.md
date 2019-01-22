@@ -11,4 +11,5 @@
     * [The System Definition](https://github.com/janfic/ISP2019/wiki/The-System-Definition)
     * [The Pack Definition](https://github.com/janfic/ISP2019/wiki/The-Pack-Definition)
 * The Translator
+  * [Translator Structure](https://github.com/janfic/ISP2019/wiki/Translator-Structure)
   * [Tricking the USER](https://github.com/janfic/ISP2019/wiki/Tricking-the-USER)
