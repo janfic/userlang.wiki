@@ -8,3 +8,5 @@
   * [The Entity Definition](https://github.com/janfic/ISP2019/wiki/The-Entity-Definition)
   * [The System Definition](https://github.com/janfic/ISP2019/wiki/The-System-Definition)
   * [The Pack Definition](https://github.com/janfic/ISP2019/wiki/The-Pack-Definition)
+* The Translator
+  * [Tricking the USER](https://github.com/janfic/ISP2019/wiki/Tricking-the-USER)
