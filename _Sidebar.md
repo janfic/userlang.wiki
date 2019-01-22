@@ -1,1 +1,7 @@
 ### Table of Contents
+* Definitions
+  * [The Component Definition](https://github.com/janfic/ISP2019/wiki/The-Component-Definition)
+  * [The Asset Definition](https://github.com/janfic/ISP2019/wiki/The-Asset-Definition)
+  * [The Entity Definition](https://github.com/janfic/ISP2019/wiki/The-Entity-Definition)
+  * [The System Definition](https://github.com/janfic/ISP2019/wiki/The-System-Definition)
+  * [The Pack Definition](https://github.com/janfic/ISP2019/wiki/The-Pack-Definition)
