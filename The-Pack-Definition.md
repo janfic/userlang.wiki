@@ -10,9 +10,14 @@ pack Core {
 	components "PositionComponent",
 		   "VelocityComponent",
 		   "FollowMouseComponent"
+
+	entities "PlayerEntity",
+		 "PelletEntity"
+
 	systems	"MovementSystem", 
 		"FollowMouseSystem", 
 		"RenderSystem"
+
 	active "MovementSystem",
 	       "FollowMouseSystem",
  	       "RenderSystem"
