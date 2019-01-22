@@ -93,3 +93,4 @@ eachFrame {
 	}
 }
 ```
+Simple! This code just adds the time since last frame, `deltaTime`, does a check and if it is met then sets the timer to 0 and adds an pellet entity to the engine.
