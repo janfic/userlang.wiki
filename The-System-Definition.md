@@ -50,3 +50,46 @@ system MovementSystem {
 	}
 }
 ```
+### Complexity
+This may seem simple but what if we wanted to spawn in some entities instead of altering them? How would we even start?
+
+A scenario in which this may be useful is if there was coins for the Player to pick up, or pellets for a snake to slither on. Lets add pellets randomly to a 2d grid.
+
+First wee can say a Pellet has attributes that include but are not limited to a PositionComponent, and a NutritionComponent, how much food it is worth to the snake, and a SpriteComponent.
+
+The PelletEntity Definition might look like this:
+```groovy
+pack "snake"
+entity PelletEntity {
+	components "PositionComponent",
+		   "NutritionComponent",
+		   "SpriteComponent"
+	defaults NutritionComponent:[amount: 2],
+		 SpriteComponent:[path:"apple.png"]
+}
+```
+Now we can make the SpawnPelletSystem:
+```groovy
+pack "snake"
+system SpawnPelletSystem {
+	
+}
+```
+Note this system doesnt need a family because we aren't changing entities, only adding them. Because we are doing this we do need a timer so we don't add a Pellet every frame. This can be a field!
+```groovy
+pack "snake"
+system SpawnPelletSystem {
+	fields timer:int
+	defaults timer:0
+}
+```
+Now we want every frame to add to the timer, and if we reach a 5000, being in miliseconds we will add another pellet. But because we don't have a family or any entities to manipulate we cannot use `eachEntity`. But we can use `eachFrame`:
+```groovy
+eachFrame {
+	timer += deltaTime
+	if(timer > 4999) {
+		timer = 0
+		engine.add([entity : "PelletEntity"])
+	}
+}
+```
