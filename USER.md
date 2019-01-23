@@ -3,15 +3,11 @@
 * `asset`|`assets`
 * `entity`|`entities`
 * `pack`
-* `fields`
-* `given`
+* `fields`|`given`
 * `run`
 * `defaults`
-* `family`
-* `families`
-* `eachFrame`
-* `endFrame`
-* `eachEntity`
+* `family`|`families`
+* `eachFrame`|`endFrame`|`eachEntity`
 * `active`
 ***
 ### Definition Structure
