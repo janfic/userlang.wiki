@@ -1,7 +1,7 @@
 ### Keywords
-* `component`
-* `asset`
-* `entity`
+* `component`|`components`
+* `asset`|`assets`
+* `entity`|`entities`
 * `pack`
 * `fields`
 * `given`
@@ -12,6 +12,7 @@
 * `eachFrame`
 * `endFrame`
 * `eachEntity`
+* `active`
 ***
 ### Definition Structure
 ```groovy
