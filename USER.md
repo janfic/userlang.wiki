@@ -31,7 +31,7 @@ component|asset|entity|system DefinitionName {
 	eachFrame|endFrame {
 		...
 	}
-	eachFrame familyName:{
+	eachEntity familyName:{
 		...
 	}
 	//for assets
